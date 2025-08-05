@@ -65,7 +65,7 @@ Feature | Description
 <p>Agents are displayed via a <code inline="">NetworkX → Plotly</code> interactive diagram and chat responses are powered by the <strong>OpenAI API</strong> (ChatCompletion <code inline="">gpt-4</code>).</p>
 <hr>
 <h3>📦 Installation &amp; Setup</h3>
-<pre><code class="language-bash">git clone https://github.com/yourusername/OmniAI-Dashboard.git
+<pre><code class="language-bash">git clone https://github.com/otiedema/OmniAI-Dashboard.git
 cd OmniAI-Dashboard
 pip install -r requirements.txt
 streamlit run main.py
@@ -104,7 +104,7 @@ openai_api_key = "sk-xxxxxxxxxxxxxxxxxxxx"
 </ul>
 <hr>
 <h3>📄 License</h3>
-<p>This project is released under the <a href="https://chatgpt.com/blob/main/LICENSE">MIT License</a>.</p>
+<p>This project is released under the MIT License.</p>
 <hr></body></html><!--EndFragment-->
 </body>
 </html># 📘 Omni AI Dashboard – Wiki Home
