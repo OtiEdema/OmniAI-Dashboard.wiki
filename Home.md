@@ -218,6 +218,6 @@ You can:
 
 ### 📄 License
 
-This project is released under the [[MIT License](https://chatgpt.com/blob/main/LICENSE)](../blob/main/LICENSE).
+This project is released under the MIT License.
 
 ---
